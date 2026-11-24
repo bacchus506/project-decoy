@@ -46,6 +46,50 @@
       margin: 32px auto;
     }
 
+    .account-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+      margin-top: 22px;
+    }
+
+    .account-button {
+      display: inline-block;
+      min-width: 132px;
+      padding: 14px 24px;
+      border: 1px solid #5a91bf;
+      border-radius: 4px;
+      color: #e9edf4;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-decoration: none;
+    }
+
+    .account-button.primary {
+      background: #5a91bf;
+      color: #0b1019;
+    }
+
+    .account-button:hover {
+      background: #82b1d8;
+      border-color: #82b1d8;
+      color: #0b1019;
+    }
+
+    .account-button:focus-visible {
+      outline: 2px solid #e9edf4;
+      outline-offset: 4px;
+    }
+
+    .account-notice {
+      color: #9ca9bc;
+      font-size: 13px;
+      line-height: 1.5;
+      margin: 18px 0 0;
+    }
+
     footer {
       padding: 28px 0 10px;
     }
@@ -64,6 +108,11 @@
     <h1>PROJECT DECOY</h1>
     <div class="line"></div>
     <p class="subtitle">Under Development</p>
+    <nav class="account-links" aria-label="Player account">
+      <a class="account-button primary" href="https://account.swgprojectdecoy.com/wp-login.php?action=register">REGISTER</a>
+      <a class="account-button" href="https://account.swgprojectdecoy.com/wp-login.php">LOGIN</a>
+    </nav>
+    <p class="account-notice">Account access currently restricted to authorized testers.</p>
   </main>
 
   <footer>
