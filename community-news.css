@@ -1,0 +1,15 @@
+#community-news {
+  width: min(100%, 680px);
+  margin: 2rem auto 0;
+  padding: 1.25rem;
+  text-align: left;
+  border: 1px solid #30455a;
+  border-radius: 8px;
+  background: #101a27;
+}
+#community-news h2 { margin: 0 0 .75rem; font-size: 1.25rem; }
+#community-news article { padding: .8rem 0; border-top: 1px solid #30455a; }
+#community-news article h3 { margin: 0 0 .35rem; font-size: 1rem; }
+#community-news article p { margin: .45rem 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+#community-news a { color: #a1cef4; }
+#community-news [data-news-status], #community-news time { color: #9ca9bc; font-size: .875rem; }
