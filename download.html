@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Download Project Decoy</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #0b1019; color: #e9edf4; font-family: Arial, Helvetica, sans-serif; }
+    main { width: min(100% - 2.5rem, 47rem); margin: 0 auto; padding: 3rem 0; }
+    a { color: #a6d1f5; }
+    a:focus-visible, button:focus-visible { outline: 2px solid #e9edf4; outline-offset: 4px; }
+    h1 { font-size: clamp(2rem, 6vw, 3.7rem); margin: .65rem 0 1.2rem; }
+    h2 { font-size: 1.3rem; margin: 0 0 .65rem; }
+    p, li { line-height: 1.6; }
+    section { margin: 1.1rem 0; border: 1px solid #3b5e7d; border-radius: .3rem; padding: 1.35rem; background: #111b28; }
+    .download { display: inline-block; border: 1px solid #5a91bf; padding: .8rem 1.05rem; border-radius: .25rem;
+      text-decoration: none; background: #5a91bf; color: #0b1019; font: inherit; font-weight: bold; }
+    .download:disabled { background: #222f3c; border-color: #6b8294; color: #cbd8e3; }
+    .detail, .notice { color: #b6c4d4; }
+    .digest { overflow-wrap: anywhere; }
+    ol { padding-left: 1.35rem; }
+    nav { display: flex; flex-wrap: wrap; gap: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <a href="./">Project Decoy</a>
+    <h1>Download the LaunchPad</h1>
+    <section aria-labelledby="installer">
+      <h2 id="installer">Windows x64 installer</h2>
+      <p>Install and update the Project Decoy game client through the LaunchPad. Game packages download directly from GitHub.</p>
+      <a class="download" href="https://github.com/bacchus506/SWG-Project-Decoy-Client/releases/download/launcher-v1.0.0/InstallProjectDecoy.exe">Download for Windows</a>
+      <p class="detail">LaunchPad 1.0.0</p>
+      <p class="detail digest">Installer SHA-256 <code>a6fefc7fd7981211e63233ff94124973f6436638183f612a873e678f9b67e045</code></p>
+    </section>
+    <section aria-labelledby="setup">
+      <h2 id="setup">Install and play</h2>
+      <ol>
+        <li>Run the Windows installer and open <strong>SWG Project Decoy</strong> from the Start menu.</li>
+        <li>Sign in to the LaunchPad with your approved Project Decoy account.</li>
+        <li>Select <strong>Install Client</strong> and wait for download and verification to finish.</li>
+        <li>Select <strong>Play</strong> and sign in through the game's login screen.</li>
+      </ol>
+      <p>New accounts require administrative approval.</p>
+      <nav aria-label="Player account">
+        <a href="https://account.swgprojectdecoy.com/wp-login.php?action=register">Register an account</a>
+        <a href="https://account.swgprojectdecoy.com/wp-login.php?action=lostpassword">Recover your password</a>
+      </nav>
+    </section>
+    <section class="notice" aria-labelledby="retail-ownership">
+      <h2 id="retail-ownership">Star Wars Galaxies — Retail Ownership Notice</h2>
+      <p>By downloading SWG: Project Decoy, you affirm that you lawfully own a legitimate retail copy of Star Wars Galaxies.</p>
+      <p>SWG: Project Decoy is an independent, unofficial, non-commercial fan project and is not affiliated with or endorsed by the original publishers or copyright holders.</p>
+      <p>All applicable intellectual property rights remain with their respective owners.</p>
+    </section>
+  </main>
+</body>
+</html>
