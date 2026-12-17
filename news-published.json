@@ -1,1 +1,81 @@
-{"schemaVersion":1,"generatedAt":"2026-12-17T16:09:01Z","entries":[{"id":"life-day-2026-development","headline":"Life Day is live on Development","description":"The Life Day event is now active on the Development galaxy. No client update is needed.","category":"community","pinned":false,"publicationStatus":"published","publishedAt":"2026-12-17T16:09:01Z","modifiedAt":"2026-12-17T16:09:01Z","content":"Log in through your usual Project Decoy launcher and visit the Life Day tree in Wayfar on Tatooine. Use the tree’s radial menu to check for gifts and the Life Day badge. The usual eligibility rules apply.","articleUrl":null,"expiresAt":null,"featuredImage":null,"externalUrl":null},{"id":"client-1-0-9-expertise","headline":"Client 1.0.9: Expertise Update","description":"A free Expertise reset, right-click rank refunds, and cleaner skill trees. The client update is available now; the Development galaxy is still closed to players.","category":"patchNotes","pinned":false,"publicationStatus":"published","publishedAt":"2026-12-16T01:12:53Z","modifiedAt":"2026-12-16T01:12:53Z","content":"• Reset Expertise now lets you refund your points directly from the Expertise window. The reset asks for confirmation and costs no credits.\n\n• Right-click a purchased rank to refund it. If another purchased skill requires it, remove that skill first.\n\n• Passive stat bonuses have been consolidated into fewer boxes. Related skills are grouped together, and skill icons stay readable when you resize the window. The Spacer background now matches the other combat trees, and Jedi Novice has its own icon.\n\n• On your first login after the game reopens, existing Expertise selections will reset once. Spent points return to their original pools: standard points stay standard, and Jedi points stay Jedi. Jedi Novice remains free.\n\nThe client update is available through the launcher now. The Development galaxy remains closed to players while we finish the compatibility check.","articleUrl":null,"expiresAt":null,"featuredImage":null,"externalUrl":null},{"id":"3a962d0f63e14692a487f4bf205ef68c","headline":"Very Early in Development","description":"Just wanted to remind you that this server is early in development","category":"general","pinned":false,"publicationStatus":"published","publishedAt":"2026-12-03T19:24:04.2189183Z","modifiedAt":"2026-12-03T19:24:01.8955464Z","content":"Hi everyone,\r\nJust wanted to remind you that this server is early in development and a whole lot of shit is still broken. I will be cleaning that up so bear with me. Don't get too involved with anything yet since more can still break.\r\n\r\nT","articleUrl":null,"expiresAt":null,"featuredImage":null,"externalUrl":null},{"id":"2a92e21a5ee54f168d08b6a47cdb030d","headline":"Launcher is Ready","description":"Our new launcher is working","category":"general","pinned":false,"publicationStatus":"published","publishedAt":"2026-12-03T04:51:27.2048893Z","modifiedAt":"2026-12-03T04:50:16.6553392Z","content":"If you dont know what this message is about you need to learn to read","articleUrl":null,"expiresAt":null,"featuredImage":null,"externalUrl":null}]}
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-17T23:46:59Z",
+  "entries": [
+    {
+      "id": "client-1-0-11-havoc-turret",
+      "headline": "Client 1.0.11: Havoc turret fix",
+      "description": "The Havoc dorsal turret now tracks the gunner and no longer adds a stray shot forward.",
+      "category": "patchNotes",
+      "pinned": false,
+      "publicationStatus": "published",
+      "publishedAt": "2026-12-17T23:46:59Z",
+      "modifiedAt": "2026-12-17T23:46:59Z",
+      "content": "The barrel and reticle can now dip to just above the cockpit. As you swing toward the rear, they rise enough to clear the hull. The pilot can still fire independently. The update is available now on Development. Close the game and open your usual Project Decoy LaunchPad to update. No manual archive or config changes are needed.",
+      "articleUrl": null,
+      "expiresAt": null,
+      "featuredImage": null,
+      "externalUrl": null
+    },
+    {
+      "id": "life-day-2026-development",
+      "headline": "Life Day is live on Development",
+      "description": "The Life Day event is now active on the Development galaxy. No client update is needed.",
+      "category": "community",
+      "pinned": false,
+      "publicationStatus": "published",
+      "publishedAt": "2026-12-17T16:09:01Z",
+      "modifiedAt": "2026-12-17T16:09:01Z",
+      "content": "Log in through your usual Project Decoy launcher and visit the Life Day tree in Wayfar on Tatooine. Use the tree’s radial menu to check for gifts and the Life Day badge. The usual eligibility rules apply.",
+      "articleUrl": null,
+      "expiresAt": null,
+      "featuredImage": null,
+      "externalUrl": null
+    },
+    {
+      "id": "client-1-0-9-expertise",
+      "headline": "Client 1.0.9: Expertise Update",
+      "description": "A free Expertise reset, right-click rank refunds, and cleaner skill trees. The client update is available now; the Development galaxy is still closed to players.",
+      "category": "patchNotes",
+      "pinned": false,
+      "publicationStatus": "published",
+      "publishedAt": "2026-12-16T01:12:53Z",
+      "modifiedAt": "2026-12-16T01:12:53Z",
+      "content": "• Reset Expertise now lets you refund your points directly from the Expertise window. The reset asks for confirmation and costs no credits.\n\n• Right-click a purchased rank to refund it. If another purchased skill requires it, remove that skill first.\n\n• Passive stat bonuses have been consolidated into fewer boxes. Related skills are grouped together, and skill icons stay readable when you resize the window. The Spacer background now matches the other combat trees, and Jedi Novice has its own icon.\n\n• On your first login after the game reopens, existing Expertise selections will reset once. Spent points return to their original pools: standard points stay standard, and Jedi points stay Jedi. Jedi Novice remains free.\n\nThe client update is available through the launcher now. The Development galaxy remains closed to players while we finish the compatibility check.",
+      "articleUrl": null,
+      "expiresAt": null,
+      "featuredImage": null,
+      "externalUrl": null
+    },
+    {
+      "id": "3a962d0f63e14692a487f4bf205ef68c",
+      "headline": "Very Early in Development",
+      "description": "Just wanted to remind you that this server is early in development",
+      "category": "general",
+      "pinned": false,
+      "publicationStatus": "published",
+      "publishedAt": "2026-12-03T19:24:04.2189183Z",
+      "modifiedAt": "2026-12-03T19:24:01.8955464Z",
+      "content": "Hi everyone,\r\nJust wanted to remind you that this server is early in development and a whole lot of shit is still broken. I will be cleaning that up so bear with me. Don't get too involved with anything yet since more can still break.\r\n\r\nT",
+      "articleUrl": null,
+      "expiresAt": null,
+      "featuredImage": null,
+      "externalUrl": null
+    },
+    {
+      "id": "2a92e21a5ee54f168d08b6a47cdb030d",
+      "headline": "Launcher is Ready",
+      "description": "Our new launcher is working",
+      "category": "general",
+      "pinned": false,
+      "publicationStatus": "published",
+      "publishedAt": "2026-12-03T04:51:27.2048893Z",
+      "modifiedAt": "2026-12-03T04:50:16.6553392Z",
+      "content": "If you dont know what this message is about you need to learn to read",
+      "articleUrl": null,
+      "expiresAt": null,
+      "featuredImage": null,
+      "externalUrl": null
+    }
+  ]
+}
