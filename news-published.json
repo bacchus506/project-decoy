@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T23:46:59Z",
+  "generatedAt": "2026-12-19T07:01:21Z",
   "entries": [
+    {
+      "id": "itv-outdoor-pickup-development-2026-12-19",
+      "headline": "Outdoor ITV pickup restrictions lifted",
+      "description": "On Development, you can now call your Instant Travel Vehicle outdoors in cities and near NPC nests. No client update is needed.",
+      "category": "patchNotes",
+      "pinned": false,
+      "publicationStatus": "published",
+      "publishedAt": "2026-12-19T07:01:21Z",
+      "modifiedAt": "2026-12-19T07:01:21Z",
+      "content": "If the usual landing spot is blocked, the ITV looks for clear ground nearby. Indoor and active-combat restrictions still apply. Use your existing ITV as usual when you log in to Development.",
+      "articleUrl": null,
+      "expiresAt": null,
+      "featuredImage": null,
+      "externalUrl": null
+    },
     {
       "id": "client-1-0-11-havoc-turret",
       "headline": "Client 1.0.11: Havoc turret fix",
