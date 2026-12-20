@@ -1,114 +1,94 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Project Decoy</title>
-  <style>
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      min-height: 100vh;
-      background: #0b1019;
-      color: #e9edf4;
-      font-family: Arial, Helvetica, sans-serif;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 32px;
-    }
-
-    main { flex: 1; display: flex; flex-direction: column;
-           justify-content: center; align-items: center; }
-
-    h1 {
-      font-size: clamp(36px, 7vw, 68px);
-      letter-spacing: 0.16em;
-      margin: 0 0 18px;
-      font-weight: 700;
-    }
-
-    .subtitle {
-      color: #9ca9bc;
-      font-size: 15px;
-      letter-spacing: 0.32em;
-      text-transform: uppercase;
-    }
-
-    .line {
-      width: 72px;
-      height: 2px;
-      background: #5a91bf;
-      margin: 32px auto;
-    }
-
-    .account-links {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 14px;
-      margin-top: 22px;
-    }
-
-    .account-button {
-      display: inline-block;
-      min-width: 132px;
-      padding: 14px 24px;
-      border: 1px solid #5a91bf;
-      border-radius: 4px;
-      color: #e9edf4;
-      font-size: 14px;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-decoration: none;
-    }
-
-    .account-button.primary {
-      background: #5a91bf;
-      color: #0b1019;
-    }
-
-    .account-button:hover {
-      background: #82b1d8;
-      border-color: #82b1d8;
-      color: #0b1019;
-    }
-
-    .account-button:focus-visible {
-      outline: 2px solid #e9edf4;
-      outline-offset: 4px;
-    }
-
-    .account-notice {
-      color: #9ca9bc;
-      font-size: 13px;
-      line-height: 1.5;
-      margin: 18px 0 0;
-    }
-  </style>
-  <link rel="stylesheet" href="community-news.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>SWG: Project Decoy</title>
+<link rel="stylesheet" href="portal.css">
+<script src="community-news.js" defer></script>
 </head>
-<body>
-  <main>
-    <h1>PROJECT DECOY</h1>
-    <div class="line"></div>
-    <p class="subtitle">Under Development</p>
-    <nav class="account-links" aria-label="Player account">
-      <a class="account-button primary" href="https://account.swgprojectdecoy.com/wp-login.php?action=register">REGISTER</a>
-      <a class="account-button" href="https://account.swgprojectdecoy.com/wp-login.php">LOGIN</a>
-      <a class="account-button" href="download.html">DOWNLOAD</a>
-    </nav>
-    <p class="account-notice">All new player accounts require administrative approval.</p>
-    <section id="community-news" aria-labelledby="community-news-title" hidden>
-      <h2 id="community-news-title">Community news</h2>
-      <p data-news-status role="status"></p>
-      <div data-news-entries></div>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<div class="frame">
+  <header class="masthead">
+    <div class="identity">
+      <div class="eyebrow">STAR WARS GALAXIES FAN PROJECT</div>
+      <p class="wordmark"><span>SWG:</span> Project Decoy</p>
+    </div>
+    <span class="build-tag">UNDER DEVELOPMENT</span>
+  </header>
+  <nav class="tabs" aria-label="Main navigation">
+    <a href="#top" aria-current="page">Home</a>
+    <a href="#game">Game Info</a>
+    <a href="#community-news">Community News</a>
+    <a href="download.html">Download</a>
+    <a href="https://account.swgprojectdecoy.com/wp-login.php">Sign In</a>
+  </nav>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker"><span></span> SWG: PROJECT DECOY</p>
+        <h1 id="hero-title">Return to a<br>living galaxy</h1>
+        <p>Explore the galaxy, build a home, and make your own way in a Star Wars sandbox.</p>
+      </div>
     </section>
-    <script src="community-news.js" defer></script>
+    <div class="columns">
+      <aside class="rail left" aria-label="Quick links and game information">
+        <section class="panel">
+          <h2 class="plate">Quick Links</h2>
+          <ul class="links">
+            <li><a href="https://account.swgprojectdecoy.com/wp-login.php?action=register">Create an account</a></li>
+            <li><a href="https://account.swgprojectdecoy.com/wp-login.php">Sign in</a></li>
+            <li><a href="download.html">Download LaunchPad</a></li>
+            <li><a href="https://account.swgprojectdecoy.com/wp-login.php?action=lostpassword">Recover your password</a></li>
+          </ul>
+        </section>
+        <section class="panel" id="game">
+          <h2 class="plate">Game Info</h2>
+          <div class="pad">
+            <p>Build your own character, set up a home, craft and trade, or take to the stars.</p>
+            <ul class="traits"><li>Classless progression</li><li>Player crafting and housing</li><li>Ground and space exploration</li></ul>
+          </div>
+        </section>
+      </aside>
+      <section class="panel news" id="community-news" aria-labelledby="community-news-title">
+        <h2 class="plate" id="community-news-title">Community News</h2>
+        <div class="news-body">
+          <article>
+            <h3>Project Decoy’s redesigned homepage is live</h3>
+            <time datetime="2026-12-20">December 20, 2026</time>
+            <p>The homepage has a new look and a Join Discord link. Your account and launcher work as before; no game update or other action is required.</p>
+          </article>
+          <p data-news-status role="status">Checking for announcements…</p>
+          <div data-news-entries></div>
+          <noscript>JavaScript is required to load the news feed. Account and download links still work.</noscript>
+        </div>
+      </section>
+      <aside class="rail right" aria-label="Download and account information">
+        <section class="panel">
+          <h2 class="plate">Download</h2>
+          <div class="pad">
+            <p class="small-title">Project Decoy LaunchPad</p>
+            <p>Get the Windows launcher to install and update the game.</p>
+            <a class="download" href="download.html"><span aria-hidden="true">↓</span> Download Launcher</a>
+            <p class="caption">Windows</p>
+          </div>
+        </section>
+        <section class="panel">
+          <h2 class="plate">Community</h2>
+          <ul class="links">
+            <li><a href="https://discord.gg/ntXrgN4SJb">Join Discord</a></li>
+          </ul>
+        </section>
+        <section class="panel">
+          <h2 class="plate">Player Accounts</h2>
+          <div class="pad"><p>New accounts require administrative approval. Once approved, use the same account to sign in to LaunchPad.</p></div>
+        </section>
+      </aside>
+    </div>
   </main>
+  <footer><span><strong>SWG: PROJECT DECOY</strong> &nbsp;·&nbsp; Fan project</span><a href="#top">Back to top ↑</a></footer>
+</div>
 </body>
 </html>

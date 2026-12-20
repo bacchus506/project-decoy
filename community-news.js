@@ -38,7 +38,6 @@
   }
 
   function render() {
-    section.hidden = lastFeed === null;
     const now = Date.now();
     const items = lastFeed?.entries.filter(item => Date.parse(item.publishedAt) <= now &&
       (item.expiresAt == null || Date.parse(item.expiresAt) > now)).sort((a, b) =>
