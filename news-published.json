@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T16:21:15.533Z",
+  "generatedAt": "2026-12-23T22:30:01.274Z",
   "entries": [
+    {
+      "id": "corellia-droid-factory-portal-client-1-0-24",
+      "headline": "Corellian Droid Factory passage fixed",
+      "description": "The hidden barrier inside the Corellian Droid Factory is fixed on Wanderhome. Update to Game Client 1.0.24.",
+      "category": "patchNotes",
+      "pinned": false,
+      "publicationStatus": "published",
+      "publishedAt": "2026-12-23T22:30:01.274Z",
+      "modifiedAt": "2026-12-23T22:30:01.274Z",
+      "content": "A hidden collision barrier blocked passage between two interior rooms in the Corellian Droid Factory on Corellia. The passage now works in both directions on Wanderhome. Open LaunchPad and let it update to Game Client 1.0.24 (or newer) before playing. If an earlier update failed, click Retry in LaunchPad. No manual file changes or reinstall are needed.",
+      "articleUrl": null,
+      "expiresAt": null,
+      "featuredImage": null,
+      "externalUrl": null
+    },
     {
       "id": "wanderhome-systems-client-1-0-21",
       "headline": "Wanderhome update: starting outfits, freer gear and more building options",
