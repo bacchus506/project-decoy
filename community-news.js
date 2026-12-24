@@ -4,7 +4,7 @@
   if (!section) return;
   const status = section.querySelector("[data-news-status]");
   const entries = section.querySelector("[data-news-entries]");
-  const source = "https://account.swgprojectdecoy.com/decoy-info/v1/news.json";
+  const source = "https://account.swgredux.org/decoy-info/v1/news.json";
   const categories = new Set(["general", "development", "patchNotes", "scheduledMaintenance", "emergency", "community"]);
   let lastFeed = null;
   let lastRefresh = 0;
