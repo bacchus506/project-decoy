@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T05:27:30.609Z",
+  "generatedAt": "2026-12-27T19:57:28.270Z",
   "entries": [
+    {
+      "id": "launcher-1-0-11-frame-and-retention",
+      "headline": "LaunchPad 1.0.11: refreshed frame and automatic cleanup",
+      "description": "A new Redux launcher frame and automatic removal of obsolete launcher versions free up disk space.",
+      "category": "patchNotes",
+      "pinned": false,
+      "publicationStatus": "published",
+      "publishedAt": "2026-12-27T19:57:28.270Z",
+      "modifiedAt": "2026-12-27T19:57:28.270Z",
+      "content": "LaunchPad 1.0.11 is live. Close and reopen your existing launcher to update automatically. No reinstall or manual file changes are needed.\n\nThe launcher now uses the updated SWG: Redux frame while retaining its existing functionality. After a successful update, LaunchPad automatically removes verified obsolete launcher versions, retaining the current version and the last stable version for rollback. This reduces launcher disk usage without removing game files, profiles or player settings.\n\nGame Client 1.0.30 and Wanderhome gameplay are unchanged.",
+      "articleUrl": null,
+      "expiresAt": null,
+      "featuredImage": null,
+      "externalUrl": null
+    },
     {
       "id": "wanderhome-client-1-0-30-optimized-splashes",
       "headline": "Wanderhome update: optimized client and new Redux splash screens",
