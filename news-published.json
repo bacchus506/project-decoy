@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T00:01:00.739Z",
+  "generatedAt": "2026-12-29T20:19:40.439Z",
   "entries": [
+    {
+      "id": "wanderhome-client-1-0-32-secrets-of-the-syren",
+      "headline": "Wanderhome update: Secrets of the Syren returns",
+      "description": "The restored Secrets of the Syren questline, additional faction-helper content, unrestricted rename timing, and Profession window corrections are live. Update to Game Client 1.0.32.",
+      "category": "patchNotes",
+      "pinned": false,
+      "publicationStatus": "published",
+      "publishedAt": "2026-12-29T20:19:40.439Z",
+      "modifiedAt": "2026-12-29T20:19:40.439Z",
+      "content": "These changes are now live on Wanderhome. Close and reopen LaunchPad if necessary and let it update to Game Client 1.0.32 before playing. Launcher 1.0.11 remains current; no manual installation is required.\n\nSecrets of the Syren: All five chapters of the restored storyline are available to Imperial, Rebel, and neutral characters. Neutral characters can continue through the appropriate faction-helper path without enlisting. Progression rewards include credits and applicable GCW or Galactic Reputation points, with additional vehicle rewards at the finale. Endgame's ground-to-space encounter no longer has a countdown, and a waypoint guides you to the target on launch.\n\nFaction helpers: Eligible neutral helpers can now access additional faction quests, including the ARC-170 and Jedi Starfighter acquisition chains and factional Corellian Corvette missions. Normal quest and pilot requirements still apply.\n\nCharacter renames: Character-age and repeat-rename waiting periods have been removed. Names must still meet the normal validity and availability requirements.\n\nProfession window: Missing Politician icons have been restored, and the Spacer details pane now displays the same icons as its reward-only roadmap milestones."
+    },
     {
       "id": "wanderhome-client-1-0-31-galactic-reputation",
       "headline": "Wanderhome update: Galactic Reputation and neutral play",
