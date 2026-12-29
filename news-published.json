@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T19:57:28.270Z",
+  "generatedAt": "2026-12-29T00:01:00.739Z",
   "entries": [
+    {
+      "id": "wanderhome-client-1-0-31-galactic-reputation",
+      "headline": "Wanderhome update: Galactic Reputation and neutral play",
+      "description": "Neutral characters can now build Galactic Reputation, assist either faction, earn equivalent rewards and retain neutral pilot training. Update to Game Client 1.0.31.",
+      "category": "patchNotes",
+      "pinned": false,
+      "publicationStatus": "published",
+      "publishedAt": "2026-12-29T00:01:00.739Z",
+      "modifiedAt": "2026-12-29T00:01:00.739Z",
+      "content": "These changes are now live on Wanderhome. Close and reopen LaunchPad if necessary and let it update to Game Client 1.0.31 before playing. Your existing Launcher 1.0.11 stays the same. No manual installation is required.\n\nGalactic Reputation: Permanently neutral characters have their own 12-rank progression, displayed in the character status window, with rank titles, badges, and rewards available through neutral vendors. Both GCW ranks and Galactic Reputation no longer decay during time away from the game; the normal weekly promotion schedule and rank requirements remain. Joining a faction pauses neutral reputation without losing earned progress. Returning to neutrality resumes that progression, while faction rank forfeiture on resignation remains unchanged.\n\nNeutral participation: Neutral helpers can assist either faction in appropriate content, including Restuss, the Hoth battle, ground and space PvP and battlefields. Restuss must be in its final phase for the applicable activities, and battlefields require at least one player on each team. Normal participation and reward requirements continue to apply. Content-specific reward currencies are shared across alignments, with legacy currency interoperability where applicable.\n\nNeutral rewards: Neutral vendors offer equivalent gear and vehicles, including recolorable, emblem-free Crusader armor and a Command BARC, as well as rank and city-invasion armor with species-appropriate options. Normal faction themepark rewards remain available through the appropriate content. Earned neutral rewards remain usable after enlistment, but equivalent neutral and faction bonuses do not stack.\n\nBanners and buffs: Faction banners and neutral beacons now provide every profession variant of the associated buff package without requiring different novice selections or multiple players to deploy flags. Applying an equivalent buff again refreshes it rather than stacking. Equivalent combat-activated neutral and faction buffs share cooldowns.\n\nNeutral pilots: Neutral pilot skills and unlocks are retained if a player resigns from their neutral squadron or enlists with a faction. Neutral quest progress resets when leaving the squadron; factional resignation rules are unchanged. Equivalent pilot bonuses do not stack.\n\nProfession window: The Profession window is restored, including the Spacer portrait and reward markers, separate pilot tabs, and the other profession paths."
+    },
     {
       "id": "launcher-1-0-11-frame-and-retention",
       "headline": "LaunchPad 1.0.11: refreshed frame and automatic cleanup",
