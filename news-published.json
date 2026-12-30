@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T20:19:40.439Z",
+  "generatedAt": "2026-12-30T02:29:45.336Z",
   "entries": [
+    {
+      "id": "wanderhome-client-1-0-33-wearable-recoloring",
+      "headline": "Wanderhome update: Free wearable recoloring",
+      "description": "Customize eligible clothing, armor and accessories using existing palettes or your own HEX colors. Update to Game Client 1.0.33.",
+      "category": "patchNotes",
+      "pinned": false,
+      "publicationStatus": "published",
+      "publishedAt": "2026-12-30T02:29:45.336Z",
+      "modifiedAt": "2026-12-30T02:29:45.336Z",
+      "content": "Free wearable recoloring is now live on Wanderhome. Close and reopen LaunchPad if necessary and update to Game Client 1.0.33 before playing. Launcher 1.0.11 remains current; no manual installation is required.\n\nEligible owned wearables with supported color channels now have a Recolor radial-menu option. This works for items in inventory, equipped gear and appearance slots, including crafted, looted and reward items with supported colors. No kit, materials, credits, profession or skill is required, and you can recolor as often as you like.\n\nSelect Use Palette to choose from the item's original palette, or Use Custom Color and enter a six-digit RGB HEX code, with or without #. For items with multiple color channels, use Previous and Next to work on each channel while previewing your chosen color combination. Apply saves the colors to the individual item; Cancel discards unapplied changes.\n\nExisting colors remain unchanged until you recolor an item. Saved colors remain with the item across logout and server restarts. The item's texture, material and lighting may influence how the selected color appears in the game."
+    },
     {
       "id": "wanderhome-client-1-0-32-secrets-of-the-syren",
       "headline": "Wanderhome update: Secrets of the Syren returns",
