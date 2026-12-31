@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T05:40:10.577Z",
+  "generatedAt": "2026-12-31T16:05:10.364Z",
   "entries": [
+    {
+      "id": "wanderhome-client-1-0-36-new-worlds",
+      "headline": "Wanderhome update: Six new worlds and Taanab space",
+      "description": "Explore Coruscant, Chandrila, Dromund Kaas, Jakku, Moraband and Nal Hutta, plus seven new orbital sectors. Update to Game Client 1.0.36.",
+      "category": "patchNotes",
+      "pinned": false,
+      "publicationStatus": "published",
+      "publishedAt": "2026-12-31T16:05:10.364Z",
+      "modifiedAt": "2026-12-31T16:05:10.364Z",
+      "content": "Game Client 1.0.36 is now live on Wanderhome. Close and reopen LaunchPad if necessary and allow it to download the update before playing. Launcher 1.0.11 remains current; no manual installation is required.\n\nExplore six new planets: Coruscant, Chandrila, Dromund Kaas, Jakku, Moraband and Nal Hutta. New ground travel destinations and shuttle connections are available where applicable, with starship terminals, orbital stations and hyperspace routes connecting the systems. Taanab now also has its own explorable space zone, accessible from Pandath.\n\nThe new orbital sectors feature distinct planetary views, traffic, patrols, hostile encounters, repeatable station duty missions and mineable asteroids. Coruscant features additional Imperial capital ships with articulated turrets. The new planets are opening for exploration; settlement populations and additional content will be expanded in future updates. Player construction on the newly added worlds is not enabled at this time.\n\nRegular expertise point removal and full tree resets are working again. Normal dependencies and separate Jedi expertise rules remain in effect.\n\nThanks to Levarris and the Stardust team for planetary ground assets, and to the creators of the additional ship models. The client credits list the applicable contributors and licenses."
+    },
     {
       "id": "wanderhome-client-1-0-34-playable-species",
       "headline": "Wanderhome update: 43 playable character choices",
@@ -53,8 +64,8 @@
       "category": "patchNotes",
       "pinned": false,
       "publicationStatus": "published",
-      "publishedAt": "2026-12-27T19:57:28.270Z",
-      "modifiedAt": "2026-12-27T19:57:28.270Z",
+      "publishedAt": "2026-12-27T19:57:28.27Z",
+      "modifiedAt": "2026-12-27T19:57:28.27Z",
       "content": "LaunchPad 1.0.11 is live. Close and reopen your existing launcher to update automatically. No reinstall or manual file changes are needed.\n\nThe launcher now uses the updated SWG: Redux frame while retaining its existing functionality. After a successful update, LaunchPad automatically removes verified obsolete launcher versions, retaining the current version and the last stable version for rollback. This reduces launcher disk usage without removing game files, profiles or player settings.\n\nGame Client 1.0.30 and Wanderhome gameplay are unchanged.",
       "articleUrl": null,
       "expiresAt": null,
