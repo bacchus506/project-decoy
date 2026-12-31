@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T02:29:45.336Z",
+  "generatedAt": "2026-12-31T05:26:51.169Z",
   "entries": [
+    {
+      "id": "wanderhome-client-1-0-34-playable-species",
+      "headline": "Wanderhome update: 43 playable character choices",
+      "description": "Create new characters from 33 additional species, cultures and droid chassis using the redesigned character creation screen. Update to Game Client 1.0.34.",
+      "category": "patchNotes",
+      "pinned": false,
+      "publicationStatus": "published",
+      "publishedAt": "2026-12-31T05:26:51.169Z",
+      "modifiedAt": "2026-12-31T05:26:51.169Z",
+      "content": "Game Client 1.0.34 is live on Wanderhome. Close and reopen LaunchPad if necessary and let it download the update before playing. Launcher 1.0.11 remains current; no manual installation is required.\n\nThe original ten playable species remain available. New character choices include Abyssin, Aqualish, Arcona, Arkanian, Bith, Cerean, Chiss, Devaronian, Duros, Echani, Feeorin, Gotal, Gran, Gungan, Hutt, Iktotchi, Ishi Tib, Kage, Kel Dor, Kubaz, Mirialan, Nautolan, Nikto, Pantoran, Quarren, Sanyassan, Togruta, Weequay and Zeltron, plus the Nightsister and Singing Mountain Clan cultural choices. B1 battle droids and IG-100 MagnaGuards are now playable too.\n\nThe species selector is an alphabetical, scrollable list. Only supported gender options are displayed, and the Show New Player Tutorial checkbox is below Generate a Name. New species and chassis have appropriate customization options; equipment that cannot visually fit a model can still be equipped where eligible and retains its normal gameplay benefits. Droids cannot occupy the unlocked Jedi slot. Existing characters and NPC appearances are unaffected.\n\nThanks to Halyn and the An Empire in Flames team for making their player-species assets available for reuse. The client credits now acknowledge their contribution and preserve the original SOE credits."
+    },
     {
       "id": "wanderhome-client-1-0-33-wearable-recoloring",
       "headline": "Wanderhome update: Free wearable recoloring",
