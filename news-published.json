@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T16:05:10.364Z",
+  "generatedAt": "2027-01-01T01:21:48.902Z",
   "entries": [
+    {
+      "id": "wanderhome-client-1-0-37-holocommunicator",
+      "headline": "Wanderhome update: Handheld holocommunicators",
+      "description": "Call other players using a handheld projector, see their animated hologram, and talk privately. Update to Game Client 1.0.37.",
+      "category": "patchNotes",
+      "pinned": false,
+      "publicationStatus": "published",
+      "publishedAt": "2027-01-01T01:21:48.902Z",
+      "modifiedAt": "2027-01-01T01:21:48.902Z",
+      "content": "Game Client 1.0.37 is now live on Wanderhome. Close and reopen LaunchPad if necessary, then allow it to download the update before playing. Launcher 1.0.11 remains current; no manual installation is required.\n\nUse /holocomm followed by a character’s first name to call another online player, or enter /holocomm by itself to open the dialing window. The recipient hears a repeating incoming-call chime and can accept or decline. Once connected, both players see a handheld projector with an animated holographic likeness of the other character. Speak normally to send your conversation privately to your contact. Use /holocomm hangup to disconnect.\n\nHolocommunicators have left-hand presentation for the four playable body rigs, including Hutts and B1 battle droids, without replacing the equipped weapon’s right-hand attachment. This is a roleplay feature; calls end during combat.\n\nThe same technology supports interactive remote NPC dialogue for future quests. Existing quests have not been changed. Personal user.cfg files are excluded from this release’s client payload."
+    },
     {
       "id": "wanderhome-client-1-0-36-new-worlds",
       "headline": "Wanderhome update: Six new worlds and Taanab space",
